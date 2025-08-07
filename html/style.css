@@ -1,0 +1,359 @@
+
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    flex: 1;
+}
+
+.logo-header {
+    width: 80px;
+    height: auto;
+}
+
+nav {
+
+    flex-grow: 1;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin-left: 30px;
+
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #1351d8;
+    font-weight: bold;
+    font-size: 1.5rem;
+    white-space: nowrap;
+}
+
+body {
+    
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.img-home {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.img-home img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.textlancamento {
+    margin-top: 20px;
+    font-size: large;
+    color: #0056b3;
+    text-align: center;
+}
+
+.video-lancamento {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.video-lancamento iframe {
+    width: 90%;
+    height: 500px;
+    border-radius: 8px;
+    border: none;
+}
+
+
+.desc-ford {
+    flex: 0 0 300px;
+    padding-right: 20px;
+}
+
+.desc-ford p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: black;
+    margin: 20px 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+
+
+
+
+
+
+
+footer{
+    max-height: 250px;
+    background-color: #1b357e;
+}
+footer .footer-flex > div:nth-last-child(2) p {
+    color: white;
+}
+.footer-flex{
+padding: 20px 0px;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+align-items: center;
+background-color: #002d62;
+gap: 150px;
+} 
+
+.redes-sociais {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.redes-sociais-text {
+    color: white;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.redes-sociais p {
+    color: white;
+    margin: 0;
+}
+
+.icone-redes {
+    display: flex;
+    gap: 10px;
+}
+
+.text-footer {
+    margin-right: 170px;
+}
+main{
+    flex: 1;
+}
+
+.car-title-flex {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.precotext {
+    margin-top: 35px;
+}
+
+.carros-flex {
+    gap: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px 0;
+}
+
+.car-selection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.p-inline{
+    display: inline-block;
+    font-size: 1.5rem;
+    color: #1351d8;
+    margin: 0;
+}
+
+.carros-bg{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.carros-bg button {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    padding: 10px 30px;
+    background-color: #1351d8;
+    color: white;
+    border-radius: 5px;
+}
+
+.contato-p3 button {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    padding: 10px 50px;
+    background-color: #1351d8;
+    color: white;
+    border-radius: 5px;
+}
+
+.contato-p3 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.contato-p3 > div {
+    margin-right: 30px;
+    max-width: 50%;
+}
+
+.contato-p3 > div img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba (0, 0, 0, 0.1);
+}
+
+.contact-section {
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 600px;
+}
+
+.form-title {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.ajusteimagem {
+    margin-top: 80px;
+}
+
+.contact-form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba (0,0,0,0.1);
+    margin: 0 auto;
+}
+
+.contact-form input[type="text"],
+.contact-form input[tyoe="email"],
+.contact-form input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    
+}
+
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    min-height: 100px;
+    resize: vertical;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+#email {
+    height: 30px;
+    resize: vertical
+}
+
+.contact-form input::placeholder {
+    color: #999;
+    font-size: 1rem;
+}
+
+.contact-form select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    box-sizing: border-box;
+    background-position: right 10px center;
+    background-size: 16px;
+    padding-right: 30px;
+    color: #999;
+    
+}
+
+.contact-form select option {
+    color: #333;
+}
+
+.contact-form select:valid {
+    color: #333;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color #0056b3 ease;
+    margin-top: 0;
+    
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+  
+  
